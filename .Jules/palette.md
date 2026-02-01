@@ -1,0 +1,3 @@
+## 2026-02-01 - Enhancing Data Visualizations in Jupyter Notebooks
+**Learning:** For data science projects in Jupyter Notebooks, UX excellence extends beyond UI components to the clarity of data visualizations. Standard plots often lack context; adding titles, descriptive axis labels, and explicit tick marks significantly improves the "at-a-glance" readability of analytical results.
+**Action:** When working with `pandas.plot` in notebooks, always include `title`, `xlabel`, `ylabel`, and relevant `xticks` (especially for discrete values like cluster counts) to ensure visualizations are self-documenting.
